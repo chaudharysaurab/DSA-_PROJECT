@@ -137,5 +137,5 @@ dsa_project.exe
 ## Author
 
 👨‍💻 **Saurab Kumar Chaudhary**\
-Summer Training Project --- *Splen Technologies and Education Pvt Ltd*\
+Summer Training Project
 Topic: *Data Structures and Algorithms 
